@@ -85,7 +85,7 @@ INSERT INTO articals (reference, name, description,  price, quantity, categorie_
 VALUES  ('REF-ORD-444', 'MacBook Air M3 13"', 'Ordinateur portable léger avec puce Apple M3, 16 Go RAM et SSD 512 Go.', 13900.00, 8, 2),
 
 -- ==========View an article's information by its identifier===========
-SELECT name , description , price FROM articals where id = 2;
+SELECT name, description , price FROM articals where id = 2;
 
 
 -- Modify the information, price, quantity or category of an item.========
